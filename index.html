@@ -1,0 +1,2429 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="张顺海个人主页 - 品牌传播、社交媒体内容运营、工作履历、作品集与联系方式。" />
+  <title>张顺海 | 品牌传播与社交媒体内容运营</title>
+  <style>
+    :root {
+      --bg: #f7f7f4;
+      --paper: #ffffff;
+      --ink: #111111;
+      --muted: #5f5f5f;
+      --line: #d9d9d3;
+      --line-dark: #111111;
+      --soft: #ededE8;
+      --shadow: 0 20px 60px rgba(17, 17, 17, 0.08);
+      --radius: 8px;
+      --max: 1160px;
+      --nav-height: 72px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        linear-gradient(rgba(17, 17, 17, 0.035) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(17, 17, 17, 0.035) 1px, transparent 1px),
+        var(--bg);
+      background-size: 34px 34px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.7;
+      letter-spacing: 0;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img,
+    svg {
+      display: block;
+      max-width: 100%;
+    }
+
+    .site-header {
+      position: fixed;
+      top: 14px;
+      left: 50%;
+      z-index: 1000;
+      width: min(calc(100% - 28px), var(--max));
+      height: var(--nav-height);
+      transform: translateX(-50%);
+      border: 1px solid var(--line-dark);
+      background: rgba(247, 247, 244, 0.88);
+      backdrop-filter: blur(18px);
+      box-shadow: var(--shadow);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      padding: 0 22px;
+      gap: 18px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      min-width: max-content;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      width: 38px;
+      height: 38px;
+      border: 1.5px solid var(--ink);
+      background: var(--paper);
+      font-size: 15px;
+      line-height: 1;
+    }
+
+    .brand-text {
+      display: grid;
+      gap: 1px;
+      line-height: 1.1;
+    }
+
+    .brand-text small {
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 500;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      width: 100%;
+    }
+
+    .nav-links a {
+      padding: 8px 10px;
+      border: 1px solid transparent;
+      color: #202020;
+      font-size: 14px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      border-color: var(--ink);
+      background: var(--paper);
+      outline: none;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 52px;
+      height: 38px;
+      border: 1px solid var(--ink);
+      border-radius: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 0;
+      cursor: pointer;
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+
+    .lang-toggle:hover,
+    .lang-toggle:focus-visible {
+      background: var(--ink);
+      color: var(--paper);
+      outline: none;
+      transform: translateY(-1px);
+    }
+
+    .menu-toggle {
+      display: none;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--ink);
+      border-radius: 0;
+      background: var(--paper);
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .menu-toggle span,
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: var(--ink);
+      content: "";
+      transition: transform 0.2s ease, opacity 0.2s ease;
+    }
+
+    .menu-toggle span::before {
+      transform: translateY(-6px);
+    }
+
+    .menu-toggle span::after {
+      transform: translateY(4px);
+    }
+
+    body.menu-open .menu-toggle span {
+      background: transparent;
+    }
+
+    body.menu-open .menu-toggle span::before {
+      transform: translateY(2px) rotate(45deg);
+    }
+
+    body.menu-open .menu-toggle span::after {
+      transform: translateY(0) rotate(-45deg);
+    }
+
+    main {
+      overflow: hidden;
+    }
+
+    section,
+    #experience {
+      scroll-margin-top: 112px;
+    }
+
+    .wrap {
+      width: min(calc(100% - 36px), var(--max));
+      margin: 0 auto;
+    }
+
+    .hero {
+      min-height: 100svh;
+      padding: 136px 0 64px;
+      display: grid;
+      align-items: center;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.04fr) minmax(320px, 0.96fr);
+      gap: 54px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 38px;
+      height: 1px;
+      background: var(--ink);
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 24px;
+      font-size: clamp(48px, 7vw, 96px);
+      line-height: 0.98;
+      letter-spacing: 0;
+    }
+
+    h2 {
+      margin-bottom: 18px;
+      font-size: clamp(30px, 4.4vw, 54px);
+      line-height: 1.05;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 700px;
+      margin-bottom: 32px;
+      color: #2f2f2f;
+      font-size: clamp(18px, 2vw, 23px);
+      line-height: 1.55;
+    }
+
+    .hero-actions,
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      padding: 11px 18px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--paper);
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.2;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .btn.secondary {
+      background: transparent;
+      color: var(--ink);
+    }
+
+    .btn.secondary:hover,
+    .btn.secondary:focus-visible {
+      background: var(--paper);
+    }
+
+    .ip-card {
+      position: relative;
+      min-height: 560px;
+      border: 1.5px solid var(--ink);
+      background: var(--paper);
+      box-shadow: var(--shadow);
+    }
+
+    .ip-card::before,
+    .ip-card::after {
+      position: absolute;
+      width: 84px;
+      height: 84px;
+      border: 1px solid var(--ink);
+      content: "";
+      pointer-events: none;
+    }
+
+    .ip-card::before {
+      top: 20px;
+      left: 20px;
+      border-right: 0;
+      border-bottom: 0;
+    }
+
+    .ip-card::after {
+      right: 20px;
+      bottom: 20px;
+      border-top: 0;
+      border-left: 0;
+    }
+
+    .ip-figure {
+      width: min(100%, 520px);
+      margin: 0 auto;
+      padding: 44px 32px 26px;
+    }
+
+    .ip-caption {
+      display: grid;
+      gap: 8px;
+      padding: 0 34px 34px;
+      text-align: center;
+    }
+
+    .ip-caption strong {
+      font-size: 22px;
+      line-height: 1.2;
+    }
+
+    .ip-caption span {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      margin-top: 40px;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+    }
+
+    .stat {
+      padding: 18px;
+      border-right: 1px solid var(--ink);
+    }
+
+    .stat:last-child {
+      border-right: 0;
+    }
+
+    .stat b {
+      display: block;
+      font-size: 30px;
+      line-height: 1;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .section-block {
+      padding: 92px 0;
+      border-bottom: 1px solid var(--line-dark);
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(220px, 0.42fr) minmax(0, 0.58fr);
+      gap: 36px;
+      align-items: start;
+      margin-bottom: 42px;
+    }
+
+    .section-label {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0;
+      text-transform: uppercase;
+    }
+
+    .section-head p {
+      margin: 0;
+      color: #333333;
+      font-size: 18px;
+      line-height: 1.75;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 0.92fr) minmax(260px, 0.48fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .resume-panel {
+      border: 1px solid var(--ink);
+      background: var(--paper);
+    }
+
+    .resume-row {
+      display: grid;
+      grid-template-columns: 160px minmax(0, 1fr);
+      gap: 24px;
+      padding: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .resume-row:last-child {
+      border-bottom: 0;
+    }
+
+    .resume-row time,
+    .resume-row .row-title {
+      color: var(--muted);
+      font-size: 13px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .resume-row p {
+      margin-bottom: 0;
+      color: #2c2c2c;
+    }
+
+    .quote-panel {
+      position: sticky;
+      top: 112px;
+      border: 1px solid var(--ink);
+      background: var(--ink);
+      color: var(--paper);
+      padding: 26px;
+    }
+
+    .quote-panel svg {
+      margin-bottom: 24px;
+    }
+
+    .quote-panel p {
+      margin-bottom: 24px;
+      font-size: 20px;
+      line-height: 1.55;
+    }
+
+    .quote-panel span {
+      color: #cfcfcf;
+      font-size: 13px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      min-height: 260px;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      padding: 24px;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+    }
+
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      min-height: 26px;
+      padding: 4px 9px;
+      border: 1px solid var(--ink);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1;
+      white-space: nowrap;
+    }
+
+    .line-icon {
+      width: 50px;
+      height: 50px;
+      border: 1px solid var(--ink);
+      padding: 9px;
+      background: var(--bg);
+    }
+
+    .card p {
+      color: #3a3a3a;
+      margin-bottom: 22px;
+    }
+
+    .meta-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .meta-list li {
+      padding: 5px 8px;
+      border: 1px solid var(--line-dark);
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1;
+    }
+
+    .product-layout {
+      display: grid;
+      grid-template-columns: minmax(280px, 0.7fr) minmax(0, 1fr);
+      gap: 24px;
+      align-items: stretch;
+    }
+
+    .product-feature {
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      padding: 30px;
+    }
+
+    .product-feature h3 {
+      font-size: 30px;
+    }
+
+    .product-feature p {
+      color: #333333;
+    }
+
+    .product-sketch {
+      margin: 26px 0;
+      border: 1px solid var(--ink);
+      background:
+        linear-gradient(rgba(17, 17, 17, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(17, 17, 17, 0.05) 1px, transparent 1px),
+        var(--bg);
+      background-size: 22px 22px;
+      padding: 20px;
+    }
+
+    .product-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .product-item {
+      display: grid;
+      grid-template-columns: 46px minmax(0, 1fr);
+      gap: 16px;
+      align-items: start;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      padding: 18px;
+    }
+
+    .product-number {
+      display: grid;
+      place-items: center;
+      width: 46px;
+      height: 46px;
+      border: 1px solid var(--ink);
+      font-weight: 900;
+    }
+
+    .product-item p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .knowledge-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      border-top: 1px solid var(--ink);
+      border-left: 1px solid var(--ink);
+      background: var(--paper);
+    }
+
+    .knowledge-cell {
+      min-height: 220px;
+      padding: 22px;
+      border-right: 1px solid var(--ink);
+      border-bottom: 1px solid var(--ink);
+    }
+
+    .knowledge-cell small {
+      display: block;
+      margin-bottom: 34px;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .knowledge-cell p {
+      margin-bottom: 0;
+      color: #333333;
+    }
+
+    .github-layout {
+      display: grid;
+      grid-template-columns: minmax(280px, 0.58fr) minmax(0, 1fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .terminal {
+      border: 1px solid var(--ink);
+      background: #111111;
+      color: #f5f5f1;
+      min-height: 100%;
+      padding: 22px;
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      font-size: 14px;
+      overflow: hidden;
+    }
+
+    .terminal-dots {
+      display: flex;
+      gap: 7px;
+      margin-bottom: 22px;
+    }
+
+    .terminal-dots span {
+      width: 10px;
+      height: 10px;
+      border: 1px solid #f5f5f1;
+      border-radius: 999px;
+    }
+
+    .terminal p {
+      margin: 0 0 12px;
+      color: #f5f5f1;
+      white-space: normal;
+      word-break: break-word;
+    }
+
+    .terminal .dim {
+      color: #b9b9b2;
+    }
+
+    .repo-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    .repo {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: start;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      padding: 20px;
+    }
+
+    .repo p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .repo .stars {
+      min-width: 64px;
+      text-align: right;
+      font-weight: 900;
+    }
+
+    .alliance {
+      position: relative;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      padding: 34px;
+    }
+
+    .alliance-map {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 28px;
+    }
+
+    .partner {
+      min-height: 160px;
+      border: 1px solid var(--ink);
+      background: var(--bg);
+      padding: 20px;
+    }
+
+    .partner p {
+      margin-bottom: 0;
+      color: var(--muted);
+    }
+
+    .contact-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 0.86fr) minmax(280px, 0.54fr);
+      gap: 30px;
+      align-items: stretch;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      padding: 34px;
+    }
+
+    .contact-panel h2 {
+      max-width: 760px;
+    }
+
+    .contact-panel p {
+      max-width: 640px;
+      color: #333333;
+      font-size: 18px;
+    }
+
+    .contact-card {
+      display: grid;
+      gap: 12px;
+      align-content: start;
+      border: 1px solid var(--ink);
+      background: var(--bg);
+      padding: 22px;
+    }
+
+    .contact-line {
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr);
+      gap: 12px;
+      align-items: start;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+      word-break: break-word;
+    }
+
+    .contact-line:last-child {
+      padding-bottom: 0;
+      border-bottom: 0;
+    }
+
+    .contact-line svg {
+      width: 24px;
+      height: 24px;
+    }
+
+    .contact-line small {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .site-footer {
+      padding: 30px 0 46px;
+      color: #2e2e2e;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      border: 1px solid var(--ink);
+      background: var(--paper);
+      padding: 18px 22px;
+      font-size: 14px;
+    }
+
+    .back-top {
+      font-weight: 800;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .section-head,
+      .about-grid,
+      .product-layout,
+      .github-layout,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .quote-panel {
+        position: relative;
+        top: auto;
+      }
+
+      .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .knowledge-grid,
+      .alliance-map {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 820px) {
+      .site-header {
+        top: 10px;
+        width: min(calc(100% - 20px), var(--max));
+        height: 64px;
+      }
+
+      .nav {
+        padding: 0 12px 0 14px;
+      }
+
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+      }
+
+      .lang-toggle {
+        min-width: 48px;
+        height: 42px;
+      }
+
+      .menu-toggle {
+        display: grid;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 76px;
+        left: 10px;
+        right: 10px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 0;
+        width: auto;
+        max-height: calc(100svh - 92px);
+        overflow-y: auto;
+        border: 1px solid var(--ink);
+        background: rgba(247, 247, 244, 0.98);
+        box-shadow: var(--shadow);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+      }
+
+      body.menu-open .nav-links {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .nav-links a {
+        padding: 16px 18px;
+        border-bottom: 1px solid var(--line);
+        font-size: 16px;
+      }
+
+      .nav-links a:last-child {
+        border-bottom: 0;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 116px 0 50px;
+      }
+
+      .ip-card {
+        min-height: auto;
+      }
+
+      .ip-figure {
+        padding: 30px 18px 12px;
+      }
+
+      .stats {
+        grid-template-columns: 1fr;
+      }
+
+      .stat {
+        border-right: 0;
+        border-bottom: 1px solid var(--ink);
+      }
+
+      .stat:last-child {
+        border-bottom: 0;
+      }
+
+      .section-block {
+        padding: 64px 0;
+      }
+
+      .cards,
+      .knowledge-grid,
+      .alliance-map {
+        grid-template-columns: 1fr;
+      }
+
+      .resume-row,
+      .repo {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .repo .stars {
+        text-align: left;
+      }
+
+      .contact-panel,
+      .alliance {
+        padding: 22px;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .wrap {
+        width: min(calc(100% - 24px), var(--max));
+      }
+
+      .brand-text small {
+        display: none;
+      }
+
+      h1 {
+        font-size: 44px;
+      }
+
+      h2 {
+        font-size: 30px;
+      }
+
+      .lead {
+        font-size: 18px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .hero-actions,
+      .contact-actions {
+        width: 100%;
+      }
+
+      .card,
+      .product-feature,
+      .product-item,
+      .knowledge-cell {
+        padding: 18px;
+      }
+    }
+
+    /* Visual polish: Apple-inspired, soft, spacious, and resume-focused. */
+    :root {
+      --bg: #f5f5f7;
+      --paper: #ffffff;
+      --ink: #1d1d1f;
+      --muted: #6e6e73;
+      --line: rgba(29, 29, 31, 0.1);
+      --line-dark: rgba(29, 29, 31, 0.14);
+      --soft: #f1f4f8;
+      --accent: #0071e3;
+      --accent-soft: #e8f2ff;
+      --sage: #edf5ef;
+      --warm: #fff8ed;
+      --shadow: 0 24px 80px rgba(29, 29, 31, 0.1);
+      --shadow-soft: 0 12px 34px rgba(29, 29, 31, 0.07);
+      --radius: 8px;
+      --max: 1180px;
+      --nav-height: 62px;
+    }
+
+    body {
+      min-height: 100vh;
+      background:
+        linear-gradient(145deg, rgba(0, 113, 227, 0.09) 0%, rgba(255, 255, 255, 0) 34%),
+        linear-gradient(210deg, rgba(235, 245, 238, 0.9) 0%, rgba(255, 255, 255, 0) 28%),
+        linear-gradient(180deg, #fbfbfd 0%, #f5f5f7 42%, #ffffff 100%);
+      background-size: auto;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    .site-header {
+      top: 16px;
+      width: min(calc(100% - 32px), 1080px);
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: 0 10px 34px rgba(29, 29, 31, 0.1);
+      -webkit-backdrop-filter: saturate(180%) blur(24px);
+      backdrop-filter: saturate(180%) blur(24px);
+    }
+
+    .nav {
+      padding: 0 14px 0 16px;
+      gap: 12px;
+    }
+
+    .brand {
+      gap: 12px;
+      font-weight: 700;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border: 0;
+      border-radius: 8px;
+      background: linear-gradient(145deg, #1d1d1f, #4b5563);
+      color: #ffffff;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .brand-text span {
+      font-size: 15px;
+      color: var(--ink);
+    }
+
+    .brand-text small {
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 600;
+    }
+
+    .nav-links {
+      gap: 2px;
+    }
+
+    .nav-links a {
+      border: 0;
+      border-radius: 8px;
+      color: rgba(29, 29, 31, 0.76);
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      border-color: transparent;
+      background: rgba(0, 113, 227, 0.09);
+      color: var(--accent);
+      transform: translateY(-1px);
+    }
+
+    .lang-toggle,
+    .menu-toggle {
+      border: 0;
+      border-radius: 8px;
+      background: rgba(29, 29, 31, 0.06);
+      color: var(--ink);
+      box-shadow: inset 0 0 0 1px rgba(29, 29, 31, 0.04);
+    }
+
+    .lang-toggle {
+      min-width: 54px;
+      font-weight: 800;
+    }
+
+    .lang-toggle:hover,
+    .lang-toggle:focus-visible,
+    .menu-toggle:hover,
+    .menu-toggle:focus-visible {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 10px 24px rgba(0, 113, 227, 0.22);
+    }
+
+    .menu-toggle span,
+    .menu-toggle span::before,
+    .menu-toggle span::after {
+      background: currentColor;
+    }
+
+    section,
+    #experience {
+      scroll-margin-top: 96px;
+    }
+
+    .hero {
+      position: relative;
+      min-height: 100svh;
+      padding: 140px 0 92px;
+      border-bottom: 0;
+      isolation: isolate;
+    }
+
+    .hero::before {
+      position: absolute;
+      inset: 94px 24px 52px;
+      z-index: -1;
+      border-radius: 8px;
+      background:
+        linear-gradient(135deg, rgba(255, 255, 255, 0.88), rgba(255, 255, 255, 0.35)),
+        linear-gradient(135deg, rgba(0, 113, 227, 0.1), rgba(237, 245, 239, 0.54) 48%, rgba(255, 248, 237, 0.65));
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.78);
+      content: "";
+    }
+
+    .hero-grid {
+      grid-template-columns: minmax(0, 1fr) minmax(320px, 0.82fr);
+      gap: 62px;
+    }
+
+    .eyebrow,
+    .section-label {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 28px;
+      background: linear-gradient(90deg, var(--accent), rgba(0, 113, 227, 0.12));
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 22px;
+      color: transparent;
+      background: linear-gradient(105deg, #1d1d1f 0%, #3f4652 45%, #0071e3 100%);
+      -webkit-background-clip: text;
+      background-clip: text;
+      font-size: 88px;
+      font-weight: 800;
+      line-height: 0.98;
+    }
+
+    h2 {
+      margin-bottom: 18px;
+      color: var(--ink);
+      font-size: 52px;
+      font-weight: 800;
+      line-height: 1.04;
+    }
+
+    h3 {
+      color: var(--ink);
+      font-size: 20px;
+      font-weight: 760;
+      line-height: 1.25;
+    }
+
+    .lead {
+      max-width: 680px;
+      color: rgba(29, 29, 31, 0.72);
+      font-size: 22px;
+      line-height: 1.55;
+    }
+
+    .btn {
+      min-height: 44px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 16px 30px rgba(0, 113, 227, 0.22);
+      font-weight: 750;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:hover,
+    .btn:focus-visible {
+      background: #0077ed;
+      box-shadow: 0 20px 38px rgba(0, 113, 227, 0.28);
+    }
+
+    .btn.secondary {
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--accent);
+      box-shadow: inset 0 0 0 1px rgba(0, 113, 227, 0.18);
+    }
+
+    .btn.secondary:hover,
+    .btn.secondary:focus-visible {
+      background: #ffffff;
+      box-shadow: 0 14px 28px rgba(29, 29, 31, 0.08), inset 0 0 0 1px rgba(0, 113, 227, 0.22);
+    }
+
+    .stats {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 42px;
+      border: 0;
+      background: transparent;
+    }
+
+    .stat {
+      border: 0;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: var(--shadow-soft);
+      padding: 20px;
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+
+    .stat b {
+      color: var(--ink);
+      font-size: 34px;
+      font-weight: 800;
+    }
+
+    .stat span {
+      color: var(--muted);
+      font-weight: 650;
+    }
+
+    .ip-card {
+      overflow: hidden;
+      min-height: 566px;
+      border: 0;
+      border-radius: 8px;
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(247, 250, 255, 0.92)),
+        linear-gradient(135deg, rgba(0, 113, 227, 0.14), rgba(237, 245, 239, 0.6));
+      box-shadow: 0 32px 90px rgba(29, 29, 31, 0.16);
+    }
+
+    .ip-card::before,
+    .ip-card::after {
+      display: none;
+    }
+
+    .ip-card svg [stroke="#111"] {
+      stroke: #293241;
+    }
+
+    .ip-card svg [fill="#f7f7f4"] {
+      fill: var(--accent-soft);
+    }
+
+    .ip-card svg [fill="#fff"] {
+      fill: rgba(255, 255, 255, 0.94);
+    }
+
+    .ip-figure {
+      padding: 44px 34px 18px;
+    }
+
+    .ip-caption {
+      margin: 0 22px 24px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.68);
+      box-shadow: inset 0 0 0 1px rgba(29, 29, 31, 0.06);
+      padding: 22px;
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+    }
+
+    .ip-caption strong {
+      color: var(--ink);
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .ip-caption span {
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.65;
+    }
+
+    .section-block {
+      padding: 108px 0;
+      border-bottom: 0;
+    }
+
+    .section-block:nth-of-type(2),
+    .section-block:nth-of-type(4) {
+      background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.2), rgba(245, 245, 247, 0.82)),
+        linear-gradient(90deg, rgba(0, 113, 227, 0.05), rgba(255, 248, 237, 0.34));
+    }
+
+    .section-head {
+      align-items: end;
+      margin-bottom: 46px;
+    }
+
+    .section-head p {
+      color: rgba(29, 29, 31, 0.68);
+      font-size: 19px;
+      line-height: 1.75;
+    }
+
+    .about-grid {
+      gap: 24px;
+    }
+
+    .resume-panel,
+    .card,
+    .contact-panel,
+    .contact-card,
+    .footer-inner {
+      border: 1px solid rgba(255, 255, 255, 0.76);
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.78);
+      box-shadow: var(--shadow-soft);
+      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(20px);
+    }
+
+    .resume-panel {
+      overflow: hidden;
+    }
+
+    .resume-row {
+      position: relative;
+      border-bottom: 1px solid rgba(29, 29, 31, 0.08);
+      padding: 26px;
+      transition: background 0.2s ease;
+    }
+
+    .resume-row::before {
+      position: absolute;
+      top: 26px;
+      bottom: 26px;
+      left: 0;
+      width: 3px;
+      border-radius: 999px;
+      background: linear-gradient(180deg, var(--accent), rgba(0, 113, 227, 0.08));
+      content: "";
+      opacity: 0;
+      transition: opacity 0.2s ease;
+    }
+
+    .resume-row:hover {
+      background: rgba(0, 113, 227, 0.035);
+    }
+
+    .resume-row:hover::before {
+      opacity: 1;
+    }
+
+    .resume-row time,
+    .resume-row .row-title {
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.45;
+    }
+
+    .resume-row p {
+      color: rgba(29, 29, 31, 0.68);
+      font-size: 15px;
+      line-height: 1.72;
+    }
+
+    .quote-panel {
+      top: 96px;
+      overflow: hidden;
+      border: 0;
+      border-radius: 8px;
+      background:
+        linear-gradient(145deg, #1d1d1f, #313843 56%, #0b4f9c);
+      box-shadow: 0 28px 78px rgba(29, 29, 31, 0.18);
+      padding: 30px;
+    }
+
+    .quote-panel svg {
+      opacity: 0.72;
+    }
+
+    .quote-panel p {
+      color: #ffffff;
+      font-size: 21px;
+      font-weight: 700;
+    }
+
+    .quote-panel span {
+      color: rgba(255, 255, 255, 0.68);
+    }
+
+    .quote-panel svg rect,
+    .quote-panel svg path {
+      stroke: rgba(255, 255, 255, 0.82);
+    }
+
+    .cards {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      position: relative;
+      grid-column: span 2;
+      overflow: hidden;
+      min-height: 306px;
+      padding: 26px;
+      transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
+    }
+
+    .card:nth-child(1),
+    .card:nth-child(6) {
+      grid-column: span 3;
+    }
+
+    .card::before {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(135deg, rgba(0, 113, 227, 0.1), rgba(255, 255, 255, 0) 42%),
+        linear-gradient(180deg, rgba(255, 255, 255, 0.48), rgba(255, 255, 255, 0));
+      content: "";
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .card > * {
+      position: relative;
+      z-index: 1;
+    }
+
+    .card:hover {
+      background: #ffffff;
+      box-shadow: 0 26px 70px rgba(29, 29, 31, 0.14);
+      transform: translateY(-6px);
+    }
+
+    .card:hover::before {
+      opacity: 1;
+    }
+
+    .card-top {
+      margin-bottom: 30px;
+    }
+
+    .tag {
+      min-height: 28px;
+      border: 0;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: #0057b8;
+      font-size: 12px;
+      font-weight: 800;
+      line-height: 1.2;
+      white-space: normal;
+    }
+
+    .line-icon {
+      width: 46px;
+      height: 46px;
+      border: 0;
+      border-radius: 8px;
+      background: linear-gradient(145deg, #f8fbff, #edf5ef);
+      box-shadow: inset 0 0 0 1px rgba(29, 29, 31, 0.06);
+      color: var(--accent);
+    }
+
+    .line-icon [stroke="#111"] {
+      stroke: currentColor;
+    }
+
+    .card p {
+      color: rgba(29, 29, 31, 0.66);
+      line-height: 1.72;
+    }
+
+    .meta-list li {
+      border: 0;
+      border-radius: 999px;
+      background: rgba(29, 29, 31, 0.055);
+      color: rgba(29, 29, 31, 0.7);
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .contact-panel {
+      overflow: hidden;
+      grid-template-columns: minmax(0, 0.95fr) minmax(300px, 0.55fr);
+      padding: 38px;
+      background:
+        linear-gradient(135deg, rgba(232, 242, 255, 0.9), rgba(255, 255, 255, 0.88) 42%, rgba(237, 245, 239, 0.8)),
+        #ffffff;
+    }
+
+    .contact-panel p {
+      color: rgba(29, 29, 31, 0.68);
+      font-size: 19px;
+      line-height: 1.7;
+    }
+
+    .contact-card {
+      gap: 0;
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.55);
+    }
+
+    .contact-line {
+      border-bottom: 1px solid rgba(29, 29, 31, 0.08);
+      padding: 16px 0;
+    }
+
+    .contact-line:first-child {
+      padding-top: 0;
+    }
+
+    .contact-line svg {
+      color: var(--accent);
+    }
+
+    .contact-line svg [stroke="#111"] {
+      stroke: currentColor;
+    }
+
+    .contact-line small {
+      color: var(--muted);
+      font-size: 11px;
+    }
+
+    .contact-line a,
+    .contact-line span {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .site-footer {
+      padding: 36px 0 52px;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      border-color: rgba(29, 29, 31, 0.06);
+      box-shadow: none;
+      font-size: 13px;
+    }
+
+    .back-top {
+      color: var(--accent);
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    @media (max-width: 1024px) {
+      .hero-grid,
+      .section-head,
+      .about-grid,
+      .contact-panel {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 68px;
+      }
+
+      h2 {
+        font-size: 44px;
+      }
+
+      .cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .card,
+      .card:nth-child(1),
+      .card:nth-child(6) {
+        grid-column: auto;
+      }
+
+      .quote-panel {
+        position: relative;
+        top: auto;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .site-header {
+        top: 10px;
+        width: min(calc(100% - 20px), var(--max));
+        height: 64px;
+      }
+
+      .nav {
+        padding: 0 10px 0 12px;
+      }
+
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+      }
+
+      .lang-toggle {
+        min-width: 48px;
+        height: 42px;
+      }
+
+      .menu-toggle {
+        display: grid;
+        width: 42px;
+        height: 42px;
+      }
+
+      .nav-links {
+        position: fixed;
+        top: 76px;
+        left: 10px;
+        right: 10px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2px;
+        width: auto;
+        max-height: calc(100svh - 92px);
+        overflow-y: auto;
+        border: 1px solid rgba(255, 255, 255, 0.72);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.88);
+        box-shadow: var(--shadow);
+        opacity: 0;
+        visibility: hidden;
+        transform: translateY(-8px);
+        -webkit-backdrop-filter: saturate(180%) blur(24px);
+        backdrop-filter: saturate(180%) blur(24px);
+        transition: opacity 0.2s ease, visibility 0.2s ease, transform 0.2s ease;
+      }
+
+      body.menu-open .nav-links {
+        opacity: 1;
+        visibility: visible;
+        transform: translateY(0);
+      }
+
+      .nav-links a {
+        border-bottom: 0;
+        padding: 16px 18px;
+        font-size: 16px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 118px 0 58px;
+      }
+
+      .hero::before {
+        inset: 82px 12px 30px;
+      }
+
+      h1 {
+        font-size: 54px;
+      }
+
+      h2 {
+        font-size: 36px;
+      }
+
+      .lead,
+      .section-head p,
+      .contact-panel p {
+        font-size: 17px;
+      }
+
+      .ip-card {
+        min-height: auto;
+      }
+
+      .stats,
+      .cards {
+        grid-template-columns: 1fr;
+      }
+
+      .stat {
+        border-bottom: 0;
+      }
+
+      .section-block {
+        padding: 70px 0;
+      }
+
+      .resume-row {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding: 22px;
+      }
+
+      .contact-panel {
+        padding: 24px;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .wrap {
+        width: min(calc(100% - 24px), var(--max));
+      }
+
+      .brand-text small {
+        display: none;
+      }
+
+      h1 {
+        font-size: 44px;
+      }
+
+      h2 {
+        font-size: 32px;
+      }
+
+      .hero-actions,
+      .contact-actions,
+      .btn {
+        width: 100%;
+      }
+
+      .card,
+      .ip-caption {
+        padding: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav" aria-label="主导航">
+      <a class="brand" href="#hero" aria-label="返回首页">
+        <span class="brand-mark">IP</span>
+        <span class="brand-text">
+          <span data-i18n="brandName">张顺海</span>
+          <small data-i18n="brandRole">品牌传播 / 社媒运营</small>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="打开导航菜单" aria-expanded="false">
+        <span aria-hidden="true"></span>
+      </button>
+      <div class="nav-links">
+        <a href="#hero" data-i18n="navHome">首页</a>
+        <a href="#about" data-i18n="navAbout">个人介绍</a>
+        <a href="#experience" data-i18n="navExperience">工作履历</a>
+        <a href="#portfolio" data-i18n="navPortfolio">作品集</a>
+        <a href="#contact" data-i18n="navContact">联系方式</a>
+      </div>
+      <button class="lang-toggle" type="button" aria-label="Switch to English" data-i18n="langButton">EN</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" aria-label="首屏 IP 形象区">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow" data-i18n="homeLabel">01 / 首页</p>
+          <h1 data-i18n="homeTitle">张顺海</h1>
+          <p class="lead" data-i18n="homeLead">
+            品牌传播与社交媒体内容运营，具备科技企业、海外品牌及文旅消费品牌项目经验，英语可作为工作语言。
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#portfolio" data-i18n="homePrimary">查看作品集</a>
+            <a class="btn secondary" href="#contact" data-i18n="homeSecondary">联系我</a>
+          </div>
+          <div class="stats" aria-label="个人成果数据">
+            <div class="stat">
+              <b>4+</b>
+              <span data-i18n="statExperience">年内容运营经验</span>
+            </div>
+            <div class="stat">
+              <b>7000w+</b>
+              <span data-i18n="statReach">校园招聘传播覆盖</span>
+            </div>
+            <div class="stat">
+              <b>3000+</b>
+              <span data-i18n="statUgc">单月有效 UGC 发布</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ip-card" aria-label="个人 IP 线稿形象">
+          <div class="ip-figure">
+            <svg viewBox="0 0 520 520" role="img" aria-labelledby="ipTitle ipDesc" xmlns="http://www.w3.org/2000/svg">
+              <title id="ipTitle">个人 IP 形象线稿</title>
+              <desc id="ipDesc">一位拿着笔记本电脑的人物线稿，周围有社交媒体节点、书本和内容草图元素。</desc>
+              <rect x="32" y="32" width="456" height="456" fill="#fff" stroke="#111" stroke-width="3"/>
+              <path d="M92 394c34-78 77-117 129-117h78c54 0 97 39 129 117" fill="none" stroke="#111" stroke-width="8" stroke-linecap="round"/>
+              <path d="M178 236c-28-25-43-61-36-101 9-55 55-93 116-93s107 38 116 93c7 40-8 76-36 101" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+              <path d="M173 152c45-15 95-15 149 0" fill="none" stroke="#111" stroke-width="7" stroke-linecap="round"/>
+              <path d="M178 184c0 54 35 96 82 96s82-42 82-96" fill="#fff" stroke="#111" stroke-width="7"/>
+              <path d="M204 198h38M278 198h38" stroke="#111" stroke-width="6" stroke-linecap="round"/>
+              <path d="M248 226c9 7 18 7 27 0" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+              <path d="M144 168h-34c-16 0-29 13-29 29v3c0 16 13 29 29 29h38" fill="none" stroke="#111" stroke-width="5"/>
+              <path d="M376 168h34c16 0 29 13 29 29v3c0 16-13 29-29 29h-38" fill="none" stroke="#111" stroke-width="5"/>
+              <rect x="152" y="336" width="216" height="116" rx="0" fill="#f7f7f4" stroke="#111" stroke-width="6"/>
+              <path d="M188 382h144M188 410h84" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="374" cy="98" r="18" fill="#fff" stroke="#111" stroke-width="5"/>
+              <circle cx="424" cy="130" r="12" fill="#fff" stroke="#111" stroke-width="4"/>
+              <circle cx="394" cy="186" r="10" fill="#fff" stroke="#111" stroke-width="4"/>
+              <path d="M390 108l24 16M419 141l-20 35" stroke="#111" stroke-width="3"/>
+              <path d="M94 94h72v52H94zM106 108h48M106 124h34" fill="#fff" stroke="#111" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M397 327h62M397 351h42M397 375h50" stroke="#111" stroke-width="4" stroke-linecap="round"/>
+              <path d="M72 314c24-10 49-10 74 0v72c-25-10-50-10-74 0z" fill="#fff" stroke="#111" stroke-width="4"/>
+              <path d="M109 314v72" stroke="#111" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="ip-caption">
+            <strong data-i18n="homePosition">一句话定位：品牌传播与社媒内容运营</strong>
+            <span data-i18n="homeCaption">从传播策略拆解到内容落地执行，搭建可复用的社媒增长与品牌表达体系。</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-label" data-i18n="aboutLabel">02 / 个人介绍</span>
+            <h2 data-i18n="aboutTitle">个人介绍</h2>
+          </div>
+          <p data-i18n="aboutIntro">
+            具备品牌 campaign 策划、社媒矩阵运营、内容策略、达人合作、数据复盘及跨部门协同经验，可独立推进传播策略到内容执行的完整链路。
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="resume-panel">
+            <div class="resume-row">
+              <span class="row-title" data-i18n="aboutRow1Label">职业定位</span>
+              <div>
+                <h3 data-i18n="aboutRow1Title">品牌传播与社媒内容运营</h3>
+                <p data-i18n="aboutRow1Text">熟悉科技企业、海外品牌及文旅消费品牌项目，能够围绕目标人群、平台语境和营销节点组织内容传播。</p>
+              </div>
+            </div>
+            <div class="resume-row">
+              <span class="row-title" data-i18n="aboutRow2Label">核心能力</span>
+              <div>
+                <h3 data-i18n="aboutRow2Title">Campaign 策划 / 社媒矩阵 / 达人合作</h3>
+                <p data-i18n="aboutRow2Text">擅长内容选题、传播节奏、UGC 引导、KOL/KOC 合作、数据监测与复盘优化，并能与业务、产品和管理团队协作交付。</p>
+              </div>
+            </div>
+            <div class="resume-row">
+              <span class="row-title" data-i18n="aboutRow3Label">教育背景</span>
+              <div>
+                <h3 data-i18n="aboutRow3Title">中国传媒大学 / 悉尼大学</h3>
+                <p data-i18n="aboutRow3Text">中国传媒大学通信工程学士、网络与新媒体文学学士双学位；悉尼大学媒体实践硕士阶段经历。英语可作为工作语言。</p>
+              </div>
+            </div>
+          </div>
+
+          <aside class="quote-panel" aria-label="个人工作理念">
+            <svg width="80" height="80" viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="10" y="10" width="60" height="60" fill="none" stroke="#f5f5f1" stroke-width="3"/>
+              <path d="M25 45c0-14 7-23 19-28M48 45c0-14 7-23 19-28" fill="none" stroke="#f5f5f1" stroke-width="5" stroke-linecap="round"/>
+            </svg>
+            <p data-i18n="quoteText">好的内容运营不是单次发布，而是把品牌信息、用户场景和平台机制组织成可持续复用的传播系统。</p>
+            <span data-i18n="quoteMeta">Brand communication · Social media · Content strategy</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-label" data-i18n="experienceLabel">03 / 工作履历</span>
+            <h2 data-i18n="experienceTitle">工作履历</h2>
+          </div>
+          <p data-i18n="experienceIntro">
+            从小米雇主品牌、新媒体内容，到 B2B 商务文案、海外社媒运营，再到文旅品牌传播，持续围绕内容增长与品牌表达积累项目经验。
+          </p>
+        </div>
+
+        <div class="resume-panel">
+          <div class="resume-row">
+            <time data-i18n="exp1Date">2025-11 - 至今</time>
+            <div>
+              <h3 data-i18n="exp1Title">海合安文旅 / 天津极地海洋度假区 - 品牌策划 / 新媒体内容运营</h3>
+              <p data-i18n="exp1Text">负责度假区品牌传播、社媒内容策划及重点营销节点落地，围绕城市微度假、亲子文旅、年轻人出游及海洋科普等场景输出多平台内容与整合传播方案。</p>
+            </div>
+          </div>
+          <div class="resume-row">
+            <time data-i18n="exp2Date">2024-03 - 2025-07</time>
+            <div>
+              <h3 data-i18n="exp2Title">TWENTYELEVEN TRADING PTY LTD - 海外社媒运营 / Social Media Executive</h3>
+              <p data-i18n="exp2Text">在悉尼负责 Instagram、TikTok、Facebook、X 等海外社媒平台内容运营，支持国际品牌推广、多市场 campaign 传播及线下活动联动。</p>
+            </div>
+          </div>
+          <div class="resume-row">
+            <time data-i18n="exp3Date">2022-04 - 2023-05</time>
+            <div>
+              <h3 data-i18n="exp3Title">甲骨易（北京）语言科技股份有限公司 - 商务文案</h3>
+              <p data-i18n="exp3Text">负责 B2B 商务内容、标案材料、企业传播文案及公众号内容运营，支持政府及企业客户项目沟通与品牌传播。</p>
+            </div>
+          </div>
+          <div class="resume-row">
+            <time data-i18n="exp4Date">2021-03 - 2022-04</time>
+            <div>
+              <h3 data-i18n="exp4Title">小米通讯技术有限公司 - 新媒体运营 / 雇主品牌运营</h3>
+              <p data-i18n="exp4Text">负责小米招聘公众号、微博、抖音等平台内容运营，支持校园招聘、雇主品牌、企业文化及员工故事传播。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="portfolio">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="section-label" data-i18n="portfolioLabel">04 / 作品集</span>
+            <h2 data-i18n="portfolioTitle">作品集</h2>
+          </div>
+          <p data-i18n="portfolioIntro">
+            以下作品来自简历中的重点项目，覆盖文旅品牌内容体系、UGC 与达人合作、海外社媒流程、多市场 campaign、B2B 内容资产和校园招聘传播。
+          </p>
+        </div>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card-top">
+              <span class="tag" data-i18n="portfolio1Tag">文旅品牌</span>
+              <svg class="line-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M8 12h32v24H8zM14 18h20M14 25h15M14 32h9" fill="none" stroke="#111" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 data-i18n="portfolio1Title">营销内容体系搭建</h3>
+            <p data-i18n="portfolio1Text">围绕春节、五一、端午、毕业季、618 等节点建立爆款内容拆解模型，支撑公众号、小红书、朋友圈、公关稿等内容落地，并实现万粉以上增量。</p>
+            <ul class="meta-list">
+              <li data-i18n="portfolio1Meta1">节点营销</li>
+              <li data-i18n="portfolio1Meta2">内容模板</li>
+              <li data-i18n="portfolio1Meta3">万粉增量</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag" data-i18n="portfolio2Tag">UGC / KOL</span>
+              <svg class="line-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <circle cx="24" cy="14" r="6" fill="none" stroke="#111" stroke-width="2"/>
+                <path d="M12 40c2-10 7-15 12-15s10 5 12 15M10 15h5M33 15h5M24 4v4" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 data-i18n="portfolio2Title">UGC 内容传播与达人合作 SOP</h3>
+            <p data-i18n="portfolio2Text">搭建游客自发传播链路，设计拍摄引导、话题标签和小红书种草方向，并从账号定位、粉丝画像、内容质量、互动率等维度建立达人筛选 SOP。</p>
+            <ul class="meta-list">
+              <li data-i18n="portfolio2Meta1">3000+ UGC</li>
+              <li data-i18n="portfolio2Meta2">达人筛选</li>
+              <li data-i18n="portfolio2Meta3">传播链路</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag" data-i18n="portfolio3Tag">海外社媒</span>
+              <svg class="line-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M13 8h18l5 5v27H13zM31 8v6h6M18 20h14M18 27h14M18 34h9" fill="none" stroke="#111" stroke-width="2"/>
+              </svg>
+            </div>
+            <h3 data-i18n="portfolio3Title">海外社媒运营流程优化</h3>
+            <p data-i18n="portfolio3Text">搭建 content calendar、内容主题分类、发布时间规划、数据监测及月度复盘机制，使用 Google Analytics、OneSight、Linkfluence 跟踪内容表现。</p>
+            <ul class="meta-list">
+              <li data-i18n="portfolio3Meta1">Content Calendar</li>
+              <li data-i18n="portfolio3Meta2">数据追踪</li>
+              <li data-i18n="portfolio3Meta3">月度复盘</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag" data-i18n="portfolio4Tag">Campaign</span>
+              <svg class="line-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M10 34c8-18 18-27 30-27M12 35h25M12 35l7-16M28 35l10-22" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 data-i18n="portfolio4Title">多市场 Social Campaign 支持</h3>
+            <p data-i18n="portfolio4Text">支持品牌在悉尼、墨尔本、东京等市场进行线上传播与线下活动联动，完成 campaign 文案、本地化内容表达、KOL 协作内容与物料传播。</p>
+            <ul class="meta-list">
+              <li data-i18n="portfolio4Meta1">悉尼</li>
+              <li data-i18n="portfolio4Meta2">墨尔本</li>
+              <li data-i18n="portfolio4Meta3">东京</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag" data-i18n="portfolio5Tag">B2B 内容</span>
+              <svg class="line-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M10 10h28v28H10zM16 17h16M16 24h16M16 31h10" fill="none" stroke="#111" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 data-i18n="portfolio5Title">B2B 内容资产与标案支持</h3>
+            <p data-i18n="portfolio5Text">参与招标文件解读、投标材料撰写、技术方案包装、新闻稿与演讲稿产出，整理资质、案例、解决方案及常用文案模块。</p>
+            <ul class="meta-list">
+              <li data-i18n="portfolio5Meta1">标案材料</li>
+              <li data-i18n="portfolio5Meta2">素材库</li>
+              <li data-i18n="portfolio5Meta3">企业传播</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag" data-i18n="portfolio6Tag">雇主品牌</span>
+              <svg class="line-icon" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M24 8l14 8v16l-14 8-14-8V16zM24 8v32M10 16l14 8 14-8" fill="none" stroke="#111" stroke-width="2" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 data-i18n="portfolio6Title">小米 2022 校园招聘整合传播</h3>
+            <p data-i18n="portfolio6Text">联动 39 个公司账号同步传播，校招内容总覆盖达 7000w+，年度招聘转化量提升 12.6%；任职期间微信公众号粉丝净增 10w+，微博粉丝净增 5w+。</p>
+            <ul class="meta-list">
+              <li data-i18n="portfolio6Meta1">39 个账号</li>
+              <li data-i18n="portfolio6Meta2">7000w+ 覆盖</li>
+              <li data-i18n="portfolio6Meta3">15w+ 粉丝增长</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-block" id="contact">
+      <div class="wrap">
+        <div class="contact-panel">
+          <div>
+            <span class="section-label" data-i18n="contactLabel">05 / 联系方式</span>
+            <h2 data-i18n="contactTitle">联系方式</h2>
+            <p data-i18n="contactIntro">
+              如需了解完整简历、作品细节或品牌传播与社媒内容运营相关合作，可以通过电话或邮箱联系我。
+            </p>
+            <div class="contact-actions">
+              <a class="btn" href="mailto:goblinzsh@outlook.com" data-i18n="contactEmailBtn">发送邮件</a>
+              <a class="btn secondary" href="tel:18054183145" data-i18n="contactPhoneBtn">拨打电话</a>
+            </div>
+          </div>
+
+          <aside class="contact-card" aria-label="联系方式列表">
+            <div class="contact-line">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 5h16v14H4zM8 3v4M16 3v4M8 12h8M8 16h5" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <div>
+                <small data-i18n="contactPhoneLabel">电话</small>
+                <a href="tel:18054183145">18054183145</a>
+              </div>
+            </div>
+            <div class="contact-line">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M3 6h18v12H3zM4 7l8 6 8-6" fill="none" stroke="#111" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+              <div>
+                <small>Email</small>
+                <a href="mailto:goblinzsh@outlook.com">goblinzsh@outlook.com</a>
+              </div>
+            </div>
+            <div class="contact-line">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12zM12 11.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" fill="none" stroke="#111" stroke-width="1.8"/>
+              </svg>
+              <div>
+                <small data-i18n="contactLocationLabel">所在地</small>
+                <span data-i18n="contactLocationText">甘肃兰州 / 可远程协作</span>
+              </div>
+            </div>
+            <div class="contact-line">
+              <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <path d="M4 6h16M4 12h16M4 18h16M8 4c2 3 2 13 0 16M16 4c-2 3-2 13 0 16" fill="none" stroke="#111" stroke-width="1.8" stroke-linecap="round"/>
+              </svg>
+              <div>
+                <small data-i18n="contactLanguageLabel">语言</small>
+                <span data-i18n="contactLanguageText">中文 / 英语工作语言</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> <span data-i18n="footerName">张顺海</span>. <span data-i18n="footerRights">版权所有。</span></span>
+      <a class="back-top" href="#hero" data-i18n="backTop">回到顶部</a>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.querySelector(".menu-toggle");
+    const links = document.querySelectorAll(".nav-links a");
+    const langButton = document.querySelector(".lang-toggle");
+    const i18nNodes = document.querySelectorAll("[data-i18n]");
+    const descriptionMeta = document.querySelector('meta[name="description"]');
+    const year = document.querySelector("#year");
+    let currentLanguage = "zh";
+
+    const translations = {
+      zh: {
+        pageTitle: "张顺海 | 品牌传播与社交媒体内容运营",
+        pageDescription: "张顺海个人主页 - 品牌传播、社交媒体内容运营、工作履历、作品集与联系方式。",
+        brandName: "张顺海",
+        brandRole: "品牌传播 / 社媒运营",
+        navHome: "首页",
+        navAbout: "个人介绍",
+        navExperience: "工作履历",
+        navPortfolio: "作品集",
+        navContact: "联系方式",
+        langButton: "EN",
+        homeLabel: "01 / 首页",
+        homeTitle: "张顺海",
+        homeLead: "品牌传播与社交媒体内容运营，具备科技企业、海外品牌及文旅消费品牌项目经验，英语可作为工作语言。",
+        homePrimary: "查看作品集",
+        homeSecondary: "联系我",
+        statExperience: "年内容运营经验",
+        statReach: "校园招聘传播覆盖",
+        statUgc: "单月有效 UGC 发布",
+        homePosition: "一句话定位：品牌传播与社媒内容运营",
+        homeCaption: "从传播策略拆解到内容落地执行，搭建可复用的社媒增长与品牌表达体系。",
+        aboutLabel: "02 / 个人介绍",
+        aboutTitle: "个人介绍",
+        aboutIntro: "具备品牌 campaign 策划、社媒矩阵运营、内容策略、达人合作、数据复盘及跨部门协同经验，可独立推进传播策略到内容执行的完整链路。",
+        aboutRow1Label: "职业定位",
+        aboutRow1Title: "品牌传播与社媒内容运营",
+        aboutRow1Text: "熟悉科技企业、海外品牌及文旅消费品牌项目，能够围绕目标人群、平台语境和营销节点组织内容传播。",
+        aboutRow2Label: "核心能力",
+        aboutRow2Title: "Campaign 策划 / 社媒矩阵 / 达人合作",
+        aboutRow2Text: "擅长内容选题、传播节奏、UGC 引导、KOL/KOC 合作、数据监测与复盘优化，并能与业务、产品和管理团队协作交付。",
+        aboutRow3Label: "教育背景",
+        aboutRow3Title: "中国传媒大学 / 悉尼大学",
+        aboutRow3Text: "中国传媒大学通信工程学士、网络与新媒体文学学士双学位；悉尼大学媒体实践硕士阶段经历。英语可作为工作语言。",
+        quoteText: "好的内容运营不是单次发布，而是把品牌信息、用户场景和平台机制组织成可持续复用的传播系统。",
+        quoteMeta: "Brand communication · Social media · Content strategy",
+        experienceLabel: "03 / 工作履历",
+        experienceTitle: "工作履历",
+        experienceIntro: "从小米雇主品牌、新媒体内容，到 B2B 商务文案、海外社媒运营，再到文旅品牌传播，持续围绕内容增长与品牌表达积累项目经验。",
+        exp1Date: "2025-11 - 至今",
+        exp1Title: "海合安文旅 / 天津极地海洋度假区 - 品牌策划 / 新媒体内容运营",
+        exp1Text: "负责度假区品牌传播、社媒内容策划及重点营销节点落地，围绕城市微度假、亲子文旅、年轻人出游及海洋科普等场景输出多平台内容与整合传播方案。",
+        exp2Date: "2024-03 - 2025-07",
+        exp2Title: "TWENTYELEVEN TRADING PTY LTD - 海外社媒运营 / Social Media Executive",
+        exp2Text: "在悉尼负责 Instagram、TikTok、Facebook、X 等海外社媒平台内容运营，支持国际品牌推广、多市场 campaign 传播及线下活动联动。",
+        exp3Date: "2022-04 - 2023-05",
+        exp3Title: "甲骨易（北京）语言科技股份有限公司 - 商务文案",
+        exp3Text: "负责 B2B 商务内容、标案材料、企业传播文案及公众号内容运营，支持政府及企业客户项目沟通与品牌传播。",
+        exp4Date: "2021-03 - 2022-04",
+        exp4Title: "小米通讯技术有限公司 - 新媒体运营 / 雇主品牌运营",
+        exp4Text: "负责小米招聘公众号、微博、抖音等平台内容运营，支持校园招聘、雇主品牌、企业文化及员工故事传播。",
+        portfolioLabel: "04 / 作品集",
+        portfolioTitle: "作品集",
+        portfolioIntro: "以下作品来自简历中的重点项目，覆盖文旅品牌内容体系、UGC 与达人合作、海外社媒流程、多市场 campaign、B2B 内容资产和校园招聘传播。",
+        portfolio1Tag: "文旅品牌",
+        portfolio1Title: "营销内容体系搭建",
+        portfolio1Text: "围绕春节、五一、端午、毕业季、618 等节点建立爆款内容拆解模型，支撑公众号、小红书、朋友圈、公关稿等内容落地，并实现万粉以上增量。",
+        portfolio1Meta1: "节点营销",
+        portfolio1Meta2: "内容模板",
+        portfolio1Meta3: "万粉增量",
+        portfolio2Tag: "UGC / KOL",
+        portfolio2Title: "UGC 内容传播与达人合作 SOP",
+        portfolio2Text: "搭建游客自发传播链路，设计拍摄引导、话题标签和小红书种草方向，并从账号定位、粉丝画像、内容质量、互动率等维度建立达人筛选 SOP。",
+        portfolio2Meta1: "3000+ UGC",
+        portfolio2Meta2: "达人筛选",
+        portfolio2Meta3: "传播链路",
+        portfolio3Tag: "海外社媒",
+        portfolio3Title: "海外社媒运营流程优化",
+        portfolio3Text: "搭建 content calendar、内容主题分类、发布时间规划、数据监测及月度复盘机制，使用 Google Analytics、OneSight、Linkfluence 跟踪内容表现。",
+        portfolio3Meta1: "Content Calendar",
+        portfolio3Meta2: "数据追踪",
+        portfolio3Meta3: "月度复盘",
+        portfolio4Tag: "Campaign",
+        portfolio4Title: "多市场 Social Campaign 支持",
+        portfolio4Text: "支持品牌在悉尼、墨尔本、东京等市场进行线上传播与线下活动联动，完成 campaign 文案、本地化内容表达、KOL 协作内容与物料传播。",
+        portfolio4Meta1: "悉尼",
+        portfolio4Meta2: "墨尔本",
+        portfolio4Meta3: "东京",
+        portfolio5Tag: "B2B 内容",
+        portfolio5Title: "B2B 内容资产与标案支持",
+        portfolio5Text: "参与招标文件解读、投标材料撰写、技术方案包装、新闻稿与演讲稿产出，整理资质、案例、解决方案及常用文案模块。",
+        portfolio5Meta1: "标案材料",
+        portfolio5Meta2: "素材库",
+        portfolio5Meta3: "企业传播",
+        portfolio6Tag: "雇主品牌",
+        portfolio6Title: "小米 2022 校园招聘整合传播",
+        portfolio6Text: "联动 39 个公司账号同步传播，校招内容总覆盖达 7000w+，年度招聘转化量提升 12.6%；任职期间微信公众号粉丝净增 10w+，微博粉丝净增 5w+。",
+        portfolio6Meta1: "39 个账号",
+        portfolio6Meta2: "7000w+ 覆盖",
+        portfolio6Meta3: "15w+ 粉丝增长",
+        contactLabel: "05 / 联系方式",
+        contactTitle: "联系方式",
+        contactIntro: "如需了解完整简历、作品细节或品牌传播与社媒内容运营相关合作，可以通过电话或邮箱联系我。",
+        contactEmailBtn: "发送邮件",
+        contactPhoneBtn: "拨打电话",
+        contactPhoneLabel: "电话",
+        contactLocationLabel: "所在地",
+        contactLocationText: "甘肃兰州 / 可远程协作",
+        contactLanguageLabel: "语言",
+        contactLanguageText: "中文 / 英语工作语言",
+        footerName: "张顺海",
+        footerRights: "版权所有。",
+        backTop: "回到顶部"
+      },
+      en: {
+        pageTitle: "Zhang Shunhai | Brand Communication and Social Media Operations",
+        pageDescription: "Zhang Shunhai personal homepage - brand communication, social media operations, work experience, portfolio and contact.",
+        brandName: "Zhang Shunhai",
+        brandRole: "Brand / Social Media",
+        navHome: "Home",
+        navAbout: "Profile",
+        navExperience: "Experience",
+        navPortfolio: "Portfolio",
+        navContact: "Contact",
+        langButton: "中文",
+        homeLabel: "01 / Home",
+        homeTitle: "Zhang Shunhai",
+        homeLead: "Brand communication and social media content operations professional with experience across technology companies, overseas brands, and culture-tourism consumer projects. English can be used as a working language.",
+        homePrimary: "View Portfolio",
+        homeSecondary: "Contact Me",
+        statExperience: "years in content operations",
+        statReach: "campus recruitment reach",
+        statUgc: "valid UGC posts in one month",
+        homePosition: "Positioning: Brand Communication and Social Media Operations",
+        homeCaption: "Building reusable social growth and brand expression systems from communication strategy to content execution.",
+        aboutLabel: "02 / Profile",
+        aboutTitle: "Profile",
+        aboutIntro: "Experienced in brand campaign planning, social media matrix operations, content strategy, creator collaboration, data review, and cross-functional coordination, with the ability to independently drive the full path from communication strategy to content execution.",
+        aboutRow1Label: "Positioning",
+        aboutRow1Title: "Brand Communication and Social Media Content Operations",
+        aboutRow1Text: "Experienced in technology, overseas brand, and culture-tourism consumer projects, with the ability to organize content communication around target audiences, platform contexts, and marketing moments.",
+        aboutRow2Label: "Core Skills",
+        aboutRow2Title: "Campaign Planning / Social Media Matrix / Creator Collaboration",
+        aboutRow2Text: "Skilled in content ideation, publishing rhythm, UGC guidance, KOL/KOC collaboration, data monitoring, review optimization, and delivery with business, product, and management teams.",
+        aboutRow3Label: "Education",
+        aboutRow3Title: "Communication University of China / University of Sydney",
+        aboutRow3Text: "Bachelor's degree in Communication Engineering and a dual Bachelor's degree in Network and New Media from Communication University of China; Master's-stage study in Media Practice at the University of Sydney. English can be used as a working language.",
+        quoteText: "Good content operations are not a single post. They turn brand messages, user scenarios, and platform mechanisms into a reusable communication system.",
+        quoteMeta: "Brand communication · Social media · Content strategy",
+        experienceLabel: "03 / Experience",
+        experienceTitle: "Experience",
+        experienceIntro: "From employer branding and new media content at Xiaomi, to B2B business copywriting, overseas social media operations, and culture-tourism brand communication, the experience is centered on content growth and brand expression.",
+        exp1Date: "2025-11 - Present",
+        exp1Title: "Haihean Culture Tourism / Tianjin Polar Ocean Resort - Brand Planning / New Media Content Operations",
+        exp1Text: "Responsible for resort brand communication, social media content planning, and key marketing campaigns, producing multi-platform content and integrated communication plans for city micro-vacations, family tourism, young travelers, and marine science scenarios.",
+        exp2Date: "2024-03 - 2025-07",
+        exp2Title: "TWENTYELEVEN TRADING PTY LTD - Social Media Executive",
+        exp2Text: "Managed Instagram, TikTok, Facebook, X and other overseas social platforms in Sydney, supporting international brand promotion, multi-market campaign communication, and offline event linkage.",
+        exp3Date: "2022-04 - 2023-05",
+        exp3Title: "Oraclebone Language Technology Co., Ltd. - Business Copywriter",
+        exp3Text: "Responsible for B2B business content, tender materials, corporate communication copy, and WeChat official account operations, supporting project communication and brand promotion for government and enterprise clients.",
+        exp4Date: "2021-03 - 2022-04",
+        exp4Title: "Xiaomi Communications Co., Ltd. - New Media Operations / Employer Branding Operations",
+        exp4Text: "Operated Xiaomi Recruitment's WeChat official account, Weibo, Douyin and other platforms, supporting campus recruitment, employer branding, corporate culture, and employee story communication.",
+        portfolioLabel: "04 / Portfolio",
+        portfolioTitle: "Portfolio",
+        portfolioIntro: "Selected projects from the resume, covering culture-tourism brand content systems, UGC and creator collaboration, overseas social operations, multi-market campaigns, B2B content assets, and campus recruitment communication.",
+        portfolio1Tag: "Culture Tourism",
+        portfolio1Title: "Marketing Content System",
+        portfolio1Text: "Built a viral-content analysis model around Spring Festival, May Day, Dragon Boat Festival, graduation season, 618 and other key moments, supporting WeChat, Xiaohongshu, Moments, PR articles, and driving 10K+ follower growth.",
+        portfolio1Meta1: "Moment Marketing",
+        portfolio1Meta2: "Content Templates",
+        portfolio1Meta3: "10K+ Growth",
+        portfolio2Tag: "UGC / KOL",
+        portfolio2Title: "UGC Communication and Creator Collaboration SOP",
+        portfolio2Text: "Built a visitor-driven sharing chain with shooting guidance, topic tags, and Xiaohongshu seeding directions, while creating a creator screening SOP based on positioning, audience profile, content quality, and engagement rate.",
+        portfolio2Meta1: "3,000+ UGC",
+        portfolio2Meta2: "Creator Screening",
+        portfolio2Meta3: "Communication Chain",
+        portfolio3Tag: "Overseas Social",
+        portfolio3Title: "Overseas Social Media Workflow Optimization",
+        portfolio3Text: "Built content calendars, theme categorization, publishing schedules, data monitoring, and monthly review mechanisms, using Google Analytics, OneSight, and Linkfluence to track performance.",
+        portfolio3Meta1: "Content Calendar",
+        portfolio3Meta2: "Data Tracking",
+        portfolio3Meta3: "Monthly Review",
+        portfolio4Tag: "Campaign",
+        portfolio4Title: "Multi-Market Social Campaign Support",
+        portfolio4Text: "Supported online communication and offline event linkage in Sydney, Melbourne, Tokyo and other markets, covering campaign copy, localized expression, KOL collaboration content, and material distribution.",
+        portfolio4Meta1: "Sydney",
+        portfolio4Meta2: "Melbourne",
+        portfolio4Meta3: "Tokyo",
+        portfolio5Tag: "B2B Content",
+        portfolio5Title: "B2B Content Assets and Tender Support",
+        portfolio5Text: "Participated in tender document analysis, proposal writing, technical solution packaging, press releases and speech drafts, while organizing qualifications, cases, solutions, and reusable copy modules.",
+        portfolio5Meta1: "Tender Materials",
+        portfolio5Meta2: "Content Library",
+        portfolio5Meta3: "Corporate Comms",
+        portfolio6Tag: "Employer Brand",
+        portfolio6Title: "Xiaomi 2022 Campus Recruitment Integrated Communication",
+        portfolio6Text: "Coordinated 39 company accounts for synchronized communication, achieving 70M+ total campus recruitment reach and a 12.6% increase in annual recruitment conversion. During the role, WeChat followers grew by 100K+ and Weibo followers by 50K+.",
+        portfolio6Meta1: "39 Accounts",
+        portfolio6Meta2: "70M+ Reach",
+        portfolio6Meta3: "150K+ Follower Growth",
+        contactLabel: "05 / Contact",
+        contactTitle: "Contact",
+        contactIntro: "For the full resume, project details, or collaboration related to brand communication and social media content operations, please reach out by phone or email.",
+        contactEmailBtn: "Email Me",
+        contactPhoneBtn: "Call Me",
+        contactPhoneLabel: "Phone",
+        contactLocationLabel: "Location",
+        contactLocationText: "Lanzhou, Gansu / Remote collaboration available",
+        contactLanguageLabel: "Languages",
+        contactLanguageText: "Chinese / English as a working language",
+        footerName: "Zhang Shunhai",
+        footerRights: "All rights reserved.",
+        backTop: "Back to Top"
+      }
+    };
+
+    year.textContent = new Date().getFullYear();
+
+    function updateMenuLabel(isOpen) {
+      const labels = currentLanguage === "zh"
+        ? ["打开导航菜单", "关闭导航菜单"]
+        : ["Open navigation menu", "Close navigation menu"];
+      toggle.setAttribute("aria-label", isOpen ? labels[1] : labels[0]);
+    }
+
+    function setLanguage(language) {
+      currentLanguage = translations[language] ? language : "zh";
+      const copy = translations[currentLanguage];
+
+      i18nNodes.forEach((node) => {
+        const key = node.dataset.i18n;
+        if (copy[key]) {
+          node.textContent = copy[key];
+        }
+      });
+
+      document.documentElement.lang = currentLanguage === "zh" ? "zh-CN" : "en";
+      document.title = copy.pageTitle;
+      descriptionMeta.setAttribute("content", copy.pageDescription);
+      langButton.setAttribute(
+        "aria-label",
+        currentLanguage === "zh" ? "Switch to English" : "切换到中文"
+      );
+      updateMenuLabel(document.body.classList.contains("menu-open"));
+
+      try {
+        localStorage.setItem("homepage-language", currentLanguage);
+      } catch (error) {
+        // Language preference is optional; the page still works if storage is unavailable.
+      }
+    }
+
+    toggle.addEventListener("click", () => {
+      const isOpen = document.body.classList.toggle("menu-open");
+      toggle.setAttribute("aria-expanded", String(isOpen));
+      updateMenuLabel(isOpen);
+    });
+
+    links.forEach((link) => {
+      link.addEventListener("click", () => {
+        document.body.classList.remove("menu-open");
+        toggle.setAttribute("aria-expanded", "false");
+        updateMenuLabel(false);
+      });
+    });
+
+    langButton.addEventListener("click", () => {
+      setLanguage(currentLanguage === "zh" ? "en" : "zh");
+    });
+
+    try {
+      setLanguage(localStorage.getItem("homepage-language") || "zh");
+    } catch (error) {
+      setLanguage("zh");
+    }
+  </script>
+</body>
+</html>
